@@ -1,4 +1,6 @@
-# Token Contador
+# tokenscope
+
+> El paquete Python se llama `token-contador` (import `token_contador`) y el comando es `token-count`.
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -9,7 +11,7 @@
 
 Antes de enviar un prompt a producción, ¿sabés cuánto te va a costar? ¿Cabe en el contexto del modelo que elegiste? ¿Hay una alternativa 10x más barata con la misma ventana de contexto?
 
-**Token Contador** responde esas preguntas en milisegundos.
+**tokenscope** responde esas preguntas en milisegundos.
 
 ---
 
@@ -30,8 +32,8 @@ Antes de enviar un prompt a producción, ¿sabés cuánto te va a costar? ¿Cabe
 ## Instalación
 
 ```bash
-git clone https://github.com/tu-usuario/token-contador
-cd token-contador
+git clone https://github.com/alvarezleonardo/tokenscope
+cd tokenscope
 pip install -e ".[dev]"
 ```
 
